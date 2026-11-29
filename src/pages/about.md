@@ -30,7 +30,7 @@ Whether you’re a curious reader, a fellow researcher or someone working on you
 My path in chemistry began in Kottayam, Kerala, and has led me to doctoral research in Ireland. Here’s a brief overview. For more, see my CV, Google Scholar and LinkedIn.
 {% include "partials/profile-links.njk" %}
 
-**PhD in Chemistry** (2025-present)  
+**PhD in Chemistry** (Nov 2025-present)  
 Bernal Institute, University of Limerick, Ireland  
 *Research :* Designing advanced electrocatalysts for key electroreduction reactions.  
 
