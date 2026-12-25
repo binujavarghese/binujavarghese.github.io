@@ -14,7 +14,7 @@ Hello friends!
 
 I'm so happy that you want to know more about my path to research. To make it easy to understand, I've broken down the topic "My Path to Research" into two short sections. Let's begin with the first one.
 
-In this section I want to introduce myself and give you a brief idea of how I came to research. So, who am I? I'm Binuja Varghese, and you can call me Binu as well if you like. Right now, I'm an IRC (Government of Ireland Postgraduate fellow) PhD researcher at the University of Limerick, Ireland. My work is in computational electrocatalysis. Let me make it simple for you: I use computers to understand how catalysts work, and to learn how we can make them more efficient for electrochemical reactions like nitrate reduction (NO3RR), which turns nitrate, a common water pollutant, into ammonia.
+In this section I want to introduce myself and give you a brief idea of how I came to research. So, who am I? I'm Binuja Varghese, and you can call me Binu as well if you like. Right now, I'm an IRC (Government of Ireland Postgraduate fellow) PhD researcher at the University of Limerick, Ireland. My work is in computational electrocatalysis. Let me make it simple for you: I use computers to understand how catalysts work, and to learn how we can make them more efficient for electrochemical reactions like nitrate reduction (NO₃RR), which turns nitrate, a common water pollutant, into ammonia.
 
 Pretty Cool! Right?
 
