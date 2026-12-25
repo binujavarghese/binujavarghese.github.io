@@ -247,3 +247,10 @@ p { margin: 0 0 1em; }
 .site-nav a:not(.btn) { font-size: 1.2rem; }
 .site-nav { gap: 30px; }
 .site-header .wordmark { font-size: 1.65rem; }
+
+/* Smaller cover photo and more space in posts */
+.post-hero { width: calc(100% - 48px); max-width: 672px; max-height: 360px; margin: 0 auto 32px; }
+.prose p { margin-bottom: 1.5em; }
+.prose h1 { font-size: 1.9rem; margin: 1.8em 0 .6em; }
+.prose blockquote { font-size: 1.1rem; }
+.prose blockquote p { margin: 0; }
