@@ -14,17 +14,19 @@ Hello friends!
 
 I'm so happy that you want to know more about my path to research. To make it easy to understand, I've broken down the topic "My Path to Research" into two short sections. Let's begin with the first one.
 
-In this section I want to introduce myself and give you a brief idea of how I came to research. So, who am I? I'm Binuja Varghese, and you can call me Binu as well if you like. Right now, I'm an IRC (Government of Ireland Postgraduate fellow) PhD researcher at the University of Limerick, Ireland. My work is in computational electrocatalysis. Let me make it simple for you: I use computers to understand how catalysts work, and to learn how we can make them more efficient for electrochemical reactions like nitrate reduction (NO3RR), which turns nitrate, a common water pollutant, into ammonia.  
+In this section I want to introduce myself and give you a brief idea of how I came to research. So, who am I? I'm Binuja Varghese, and you can call me Binu as well if you like. Right now, I'm an IRC (Government of Ireland Postgraduate fellow) PhD researcher at the University of Limerick, Ireland. My work is in computational electrocatalysis. Let me make it simple for you: I use computers to understand how catalysts work, and to learn how we can make them more efficient for electrochemical reactions like nitrate reduction (NO3RR), which turns nitrate, a common water pollutant, into ammonia.
+
 Pretty Cool! Right?
 
-# **Growing up in Kottayam**
+## **Growing up in Kottayam**
 
 My father is a mathematics teacher, and I've loved maths and science since my childhood. But my real curiosity for research began later, during my bachelor's at CMS College, Kottayam. I'll come to that story soon!
 
 I did my schooling at CMS High School, Kottayam, where I received the Best Outgoing Student award and finished my 10th with full A+. Then I did my higher secondary education at St. Anne's Girls Higher Secondary School, Kottayam, where I finished with a perfect score of 1200/1200 in the Biomaths stream.  
+
 But it wasn't only books! At St. Anne's I served as the Volunteer Secretary of the NSS, the National Service Scheme, where students volunteer for the community, and I was named Best NSS Volunteer. I also won an A grade for Vanchipattu, the traditional boat song of Kerala, at the State Youth Festival in 2018-19 and again in 2019-20.
 
-# **Why chemistry? &amp; How I found research**
+## **Why chemistry? &amp; How I found research**
 
 Once there was a small girl in Kottayam who always wanted to become a scientist. And now she is one, doing her PhD research in Ireland! Yes, that small girl is me.
 
