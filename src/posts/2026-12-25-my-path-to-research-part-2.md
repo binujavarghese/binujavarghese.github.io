@@ -75,6 +75,6 @@ Writing a proposal is very different from writing an exam. There's no answer key
 In November 2025, I moved to Limerick, and a new chapter began. And then, in 2026, the news came: I had won the IRC! My project is NITRO-GENIUS, and it uses computers and machine learning to find better catalysts for turning nitrogen from the air into ammonia, which is used to make fertilisers. You can read about it in the UL news.
 These days, I use computers to understand catalysts for electrochemical reactions. Alloys, zinc reactions, machine learning and a protein that never sits still may sound like four completely different stories. But each one taught me something, and together they brought me here.
 
-# **A small message for you**
+## **A small message for you**
 
 If you're a student reading this, please don't worry if you haven't found your path yet. Having the motivation and curiosity to learn is important. If you have that, you'll figure out the ways, and you can grow up to your dreams! For me, it all started with one conversation. So ask your questions, talk to your teachers, and don't be afraid to try. Who knows? Your path to research may also begin with a simple conversation!
