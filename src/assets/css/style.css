@@ -262,3 +262,5 @@ p { margin: 0 0 1em; }
 .post .prose p { margin-bottom: 1.1em; }
 .post .prose blockquote p { margin: 0; }
 .post .prose h2 { margin: 1.5em 0 .5em; }
+/* Smaller photo on the About page */
+.page .prose img[src*="Binuja-1"] { width: 380px; max-width: 100%; height: auto; }
