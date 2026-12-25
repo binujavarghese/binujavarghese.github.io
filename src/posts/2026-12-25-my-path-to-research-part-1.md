@@ -18,15 +18,21 @@ In this section I want to introduce myself and give you a brief idea of how I ca
 
 Pretty Cool! Right?
 
+So, how did I end up doing this? Let's go back to where it all began.
+
 ## **Growing up in Kottayam**
 
-My father is a mathematics teacher, and I've loved maths and science since my childhood. But my real curiosity for research began later, during my bachelor's at CMS College, Kottayam. I'll come to that story soon!
+My father is a mathematics teacher, and I've loved maths and science since my childhood. 
 
-I did my schooling at CMS High School, Kottayam, where I received the Best Outgoing Student award and finished my 10th with full A+. Then I did my higher secondary education at St. Anne's Girls Higher Secondary School, Kottayam, where I finished with a perfect score of 1200/1200 in the Biomaths stream.  
+I did my schooling at CMS High School, Kottayam, where I was an NCC (National Cadet Corps) cadet and took part in various sports and arts events. I finished my 10th with full A+ and also received the Best Outgoing Student award there.
+
+Then I did my higher secondary education at St. Anne's Girls Higher Secondary School, Kottayam, where I finished with a perfect score of 1200/1200 in the biomaths stream. In 2020, around 4.42 lakh  candidates took the plus two exams in Kerala, and I was one of only 234 across all streams to get full marks!
 
 But it wasn't only books! At St. Anne's I served as the Volunteer Secretary of the NSS, the National Service Scheme, where students volunteer for the community, and I was named Best NSS Volunteer. I also won an A grade for Vanchipattu, the traditional boat song of Kerala, at the State Youth Festival in 2018-19 and again in 2019-20.
 
-## **Why chemistry? &amp; How I found research**
+But my real curiosity for research began later, during my bachelor's at CMS College, Kottayam. Let me tell you that story now!
+
+**Why chemistry? &amp; How I found research**
 
 Once there was an ambitious who always wanted to become a scientist. And now she is  doing her PhD research in Ireland! 
 
