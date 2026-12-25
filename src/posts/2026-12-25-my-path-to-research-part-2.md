@@ -11,9 +11,9 @@ draft: false
 ---
 > **Receiving the Dr. Thomas Award for the Best Outgoing Student, CMS College, 2025**
 
-Hello friends!
+Welcome back! 
 
-Welcome back! In Part 1, I told you who I am and how I found research. In this section I'm going to take you through my academic journey, step by step. Let's start with my BSc.
+In Part 1, I told you who I am and how I found research. In this section I'm going to take you through my academic journey, step by step. Let's start with my BSc.
 
 ## **My BSc years at CMS College (2020 to 2023)**
 
