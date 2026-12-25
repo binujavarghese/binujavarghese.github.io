@@ -18,7 +18,7 @@ In this section I want to introduce myself and give you a brief idea of how I ca
 
 Pretty Cool! Right?
 
-**Growing up in Kottayam**
+## **Growing up in Kottayam**
 
 My father is a mathematics teacher, and I've loved maths and science since my childhood. But my real curiosity for research began later, during my bachelor's at CMS College, Kottayam. I'll come to that story soon!
 
