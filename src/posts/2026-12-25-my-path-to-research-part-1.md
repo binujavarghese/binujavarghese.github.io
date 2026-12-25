@@ -18,7 +18,7 @@ In this section I want to introduce myself and give you a brief idea of how I ca
 
 Pretty Cool! Right?
 
-## **Growing up in Kottayam**
+**Growing up in Kottayam**
 
 My father is a mathematics teacher, and I've loved maths and science since my childhood. But my real curiosity for research began later, during my bachelor's at CMS College, Kottayam. I'll come to that story soon!
 
@@ -28,11 +28,11 @@ But it wasn't only books! At St. Anne's I served as the Volunteer Secretary of t
 
 ## **Why chemistry? &amp; How I found research**
 
-Once there was a small girl in Kottayam who always wanted to become a scientist. And now she is one, doing her PhD research in Ireland! Yes, that small girl is me.
+Once there was an ambitious who always wanted to become a scientist. And now she is  doing her PhD research in Ireland! 
 
-My passion for chemistry didn't come all at once. It grew slowly, step by step, through my academic journey. In 2020 I joined CMS College Kottayam to begin my bachelor's degree in chemistry, and that's where my real curiosity for research began. Thanks to the 17 amazing faculty members of the Department of Chemistry, CMS College! And a special thanks to my mentor and class warden, Dr. Vibin Ipe Thomas, because my research began with a conversation with him.
+My passion for chemistry didn't come all at once. It grew slowly, step by step, through my academic journey. In 2020 I joined CMS College Kottayam to begin my bachelor's degree in chemistry, and that's where my real curiosity for research began. Thanks to the 17 amazing faculty members of the Department of Chemistry, CMS College! And a special thanks to my mentor and class warden, Prof. Vibin Ipe Thomas, because my research began with a conversation with him.
 
-So, how did I find research? As I said, it actually started with a conversation. In 2021, while I was still a bachelor's student, Dr. Vibin and I talked about attempting research, and that's how I joined my first project. My path to research began right there.
+So, how did I find research? As I said, it actually started with a conversation. In 2021, while I was still a bachelor's student, Prof. Vibin and I talked about attempting research, and that's how I joined my first project. My path to research began right there.
 
 So, what was the project about? Let me explain. A chemical equation shows only what we start with and what we get at the end. But what happens in between? That's what we wanted to know, step by step, and we used computers to study it. Chemists call this the mechanism of a reaction.
 
