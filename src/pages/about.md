@@ -20,14 +20,14 @@ So this blog is where I do that. Here you’ll find:
 Science, Simplified: core ideas in science, explained for everyone
 For Researchers: methods, tools and lessons for fellow researchers
 PhD Diaries: what doing a PhD is really like
-Habits & Motivation: what I’m learning about focus and growth
+Habits &amp; Motivation: what I’m learning about focus and growth
 Beyond the Lab: trips, small moments and personal stories
 
 Whether you’re a curious reader, a fellow researcher or someone working on yourself, I’m really glad you’re here.
 
 ## Academic journey
 
-My path in chemistry began in Kottayam, Kerala, and has led me to doctoral research in Ireland. Here’s a brief overview. For more, see my CV, Google Scholar and LinkedIn.
+My path in chemistry began in Kottayam, Kerala, and has led me to doctoral research in Ireland. Here’s a brief overview. For more, see my condensed CV, Google Scholar and LinkedIn.  
 {% include "partials/profile-links.njk" %}
 
 **PhD in Chemistry** (Nov 2025-present)  
@@ -56,10 +56,4 @@ I'd love to hear from you, whether it's a question, a story, an idea or a though
 
 With love,
 
-
-
 ![Binuja](/images/binuja-signature.png)
-
-
-
-&nbsp;
