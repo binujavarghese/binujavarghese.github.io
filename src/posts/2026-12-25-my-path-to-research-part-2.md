@@ -30,7 +30,7 @@ As an INSPIRE Fellow of the Government of India, I got the opportunity to do int
 
 There I worked on high-entropy alloys. The name sounds difficult, so let me make it simple for you. Most alloys we know have one main metal, with small amounts of others added to it. Steel is a classic example, as it's mostly iron. But in a high-entropy alloy, there is no one main element. Several elements share the stage, like a team without a captain. So, the question we were asking was: how many different elements can live together happily in one alloy?
 
-For this internship, I missed almost all my sixth semester classes (and even my class tour!). But what I got in return was an amazing experience, and that's where the seeds of research were planted in me. I also want to thank the lab members at IACS, who guided me so well when I was a young, motivated student.
+For this internship, I missed almost all my sixth semester classes (and even my class tour!). But what I got in return was an amazing experience, and that's where the seeds of research were planted in me.
 
 ## **My MSc years (2023 to 2025)**
 
@@ -45,7 +45,7 @@ So, how many elements are just right? We looked at around 500,000 compounds in a
 
 But why three or four? It comes down to electronegativity, which tells us how strongly an atom pulls electrons towards itself. Our key result was a sweet spot: the average difference in electronegativity between the atoms is about 0.5 to 1.0, and the average sum is about 5.0 to 6.5 (on the Oganov scale). So the atoms are different from each other, but not too different. It's like building a good team: you want some variety, but everyone still must work together.
 
-Interesting!!
+Interesting, isn't it?
 
 ## **Two more publications during MSc**
 
@@ -53,7 +53,7 @@ My second paper came from VIT research group, and it was about a cross-coupling 
 
 My third paper was quite different, because this time we were teaching a computer to predict chemistry! Before you run a reaction, it would be great to know how much product you're going to get, wouldn't it? Chemists call this the yield. We used machine learning, where the computer learns from reactions we already know and then predicts the yield of others. There were twelve of us on that paper, so it was a real team effort, and it was published in [Theoretical Chemistry Accounts](https://doi.org/10.1007/s00214-024-03159-0).
 
-## **Sharing my work with others**
+## **Sharing my work with others: Conferences!!**
 
 Of course, research isn't complete until you share it. And for me, sharing my research has been a great experience!
 
@@ -68,7 +68,7 @@ For my master's thesis in 2025, I worked with Prof. Nisanth N. Nair at IIT Kanpu
 
 What's special about it? Many proteins fold into one definite shape, but this one keeps changing. So, how do you study something that won't sit still? We used molecular dynamics, a computer simulation that follows how the atoms move over time. It's almost like watching a film of the molecule!
 
-It was my first time learning molecular dynamics, and it was amazing.
+It was my first time learning molecular dynamics, and it was amazing. With this project, I finished my master's, and my years at CMS College came to a close. But there was one more special moment waiting for me!
 
 ## **Best Outgoing Student, CMS College 2025!!**
 
@@ -87,11 +87,13 @@ Soon after my results came, I got an interview for a PhD, and then my admission 
 
 Along with that came another big step: applying for the Government of Ireland Postgraduate Scholarship, which many of us still call the IRC. So, what is it? It's a national award in Ireland that supports research students, and it's very competitive. You don't just send your marks. You have to write a research proposal: what do you want to study, why does it matter, and how will you do it?
 
-Writing a proposal is very different from writing an exam. There's no answer key! You have to think about your own idea, plan it step by step, and explain it so clearly that someone else believes in it too. I'm so grateful to my supervisor, whose guidance through all of this was incredible.
+This was my first research proposal, and writing one is very different from writing an exam. There's no answer key! You have to think about your own idea, plan it step by step, and explain it so clearly that someone else believes in it too. I'm so grateful to my supervisor, whose guidance through all of this was incredible.
 
-In November 2025, I moved to Limerick, and a new chapter began. And then, in 2026, the news came: I had won the IRC! My project is NITRO-GENIUS, and it uses computers and machine learning to find better catalysts for turning nitrogen from the air into ammonia, which is used to make fertilisers. You can read about it in the [UL news](https://www.ul.ie/news/ul-early-stage-researchers-receive-eur26-million-in-government-of-ireland-awards).
+In November 2025, I moved to Limerick, and a new chapter began. And then, in 2026, the news came: I had won the IRC! My project is NITRO-GENIUS, and it uses computers and machine learning to find better catalysts for turning nitrogen  into ammonia, which is used to make fertilisers. You can read about it in the [UL news](https://www.ul.ie/news/ul-early-stage-researchers-receive-eur26-million-in-government-of-ireland-awards).
 
 These days, I use computers to understand catalysts for electrochemical reactions. Alloys, zinc reactions, machine learning and a protein that never sits still may sound like four completely different stories. But each one taught me something, and together they brought me here.
+
+And now I've happily entered the second year of my PhD! It's going great, I'm learning something new every day, and I'm excited to see where this path takes me next.
 
 ## **A small message for you**
 
