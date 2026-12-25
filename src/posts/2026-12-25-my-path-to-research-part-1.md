@@ -8,6 +8,8 @@ image: /images/path-1-cms-college.jpg
 featured: true
 draft: false
 ---
+> CMS College Kottayam, Kerala, India, where my research journey began!
+
 Hello friends!
 
 I'm so happy that you want to know more about my path to research. To make it easy to understand, I've broken down the topic "My Path to Research" into two short sections. Let's begin with the first one.
