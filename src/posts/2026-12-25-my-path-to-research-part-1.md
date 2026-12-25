@@ -8,7 +8,7 @@ image: /images/path-1-cms-college.jpg
 featured: true
 draft: false
 ---
-> CMS College Kottayam, Kerala, India, where my research journey began!
+> **CMS College Kottayam, Kerala, India, where my research journey began!**
 
 Hello friends!
 
