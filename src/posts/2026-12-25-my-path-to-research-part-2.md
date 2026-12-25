@@ -95,4 +95,6 @@ These days, I use computers to understand catalysts for electrochemical reaction
 
 ## **A small message for you**
 
-If you're a student reading this, please don't worry if you haven't found your path yet. Having the motivation and curiosity to learn is important. If you have that, you'll figure out the ways, and you can grow up to your dreams! For me, it all started with one conversation. So ask your questions, talk to your teachers, and don't be afraid to try. Who knows? Your path to research may also begin with a simple conversation!
+If you're a student reading this, please don't worry if you haven't found your path yet. Having the motivation and curiosity to learn is important. If you have that, you'll figure out the ways, and you can grow up to your dreams! For me, it all started with one conversation. So ask your questions, talk to your teachers, and don't be afraid to try. Who knows?
+
+ Your path to research may also begin with a simple conversation!
