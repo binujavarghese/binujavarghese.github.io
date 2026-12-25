@@ -9,35 +9,31 @@ image: /images/path-2-award.jpg
 featured: true
 draft: false
 ---
+> Receiving the Dr. Thomas Award for the Best Outgoing Student, CMS College, 2025
 
 Hello friends!
 
 Welcome back! In Part 1, I told you who I am and how I found research. In this section I'm going to take you through my academic journey, step by step. Let's start with my BSc.
 
-#   
 **My BSc years at CMS College (2020 to 2023)**
 
 I started my BSc in chemistry at CMS College Kottayam in 2020. My BSc years were not just about attending lectures and writing exams. I was involved in a lot of academic activities, and peer teaching and mentoring were a huge part of that. So, what is peer teaching? It's students teaching students. We split into small groups, and each group had a group leader. We arranged classes for each other on the difficult topics and planned for our exams together, all under the guidance of our class warden, Dr. Vibin. And of course, when you teach a topic to a friend, you quickly find out how well you understand it yourself!
 Along with that, I was an active NSS volunteer, and in my final year I served as the Association Secretary of the Chemistry Department, where I helped to organise a number of science events. All of that gave me a lot of learning and experience outside the classroom. I graduated in 2023 with an A+.
 
-#   
 **My first research project**
 
 As I mentioned in Part 1, my research started back in 2021 with Prof. Vibin Ipe Thomas and his VIT Research Group at CMS College. While I was doing my BSc, I worked with him on the mechanism of an organic reaction, which means working out exactly how the reaction happens, step by step. Those were my first steps into computational chemistry. No flasks, no flames, just a computer and a whole lot of questions!
 
-#   
 **A new city and my first internship: IACS Kolkata!!**
 
 As an INSPIRE Fellow of the Government of India, I got the opportunity to do internships. So, in 2023, during the final year of my BSc, I did my BSc project with Prof. Ayan Datta at the Indian Association for the Cultivation of Science (IACS), Kolkata.
 There I worked on high-entropy alloys. The name sounds difficult, so let me make it simple for you. Most alloys we know have one main metal, with small amounts of others added to it. Steel is a classic example, as it's mostly iron. But in a high-entropy alloy, there is no one main element. Several elements share the stage, like a team without a captain. So, the question we were asking was: how many different elements can live together happily in one alloy?
 For this internship, I missed almost all my sixth semester classes (and even my class tour!). But what I got in return was an amazing experience, and that's where the seeds of research were planted in me. I also want to thank the lab members at IACS, who guided me so well when I was a young, motivated student.
 
-#   
 **My MSc years (2023 to 2025)**
 
 After my BSc, I carried on at CMS College for my MSc in Applied Chemistry and finished with the second rank. My INSPIRE Fellowship also continued. Those were very busy years, because I was studying and doing research at the same time. And that's also when my first papers came out!
 
-#   
 **My first paper, in JACS!**
 
 In 2024, my work from IACS Kolkata was published in the Journal of American Chemical Society, or JACS, as chemists call it. That was my first paper! It was a very good start, and a great springboard for my research.
@@ -46,13 +42,11 @@ So, how many elements are just right? We looked at around 500,000 compounds in a
 But why three or four? It comes down to electronegativity, which tells us how strongly an atom pulls electrons towards itself. Our key result was a sweet spot: the average difference in electronegativity between the atoms is about 0.5 to 1.0, and the average sum is about 5.0 to 6.5 (on the Oganov scale). So the atoms are different from each other, but not too different. It's like building a good team: you want some variety, but everyone still must work together.
 Interesting!!
 
-#   
 **Two more publications during MSc**
 
 My second paper came from VIT research group, and it was about a cross-coupling reaction that uses a zinc catalyst. Cross-coupling is a way of joining two molecules together, a bit like connecting two puzzle pieces. We wanted to understand how the reaction happens, and why it needs a helper called a base. This work was published in the Journal of Physical Organic Chemistry.
 My third paper was quite different, because this time we were teaching a computer to predict chemistry! Before you run a reaction, it would be great to know how much product you're going to get, wouldn't it? Chemists call this the yield. We used machine learning, where the computer learns from reactions we already know and then predicts the yield of others. There were twelve of us on that paper, so it was a real team effort, and it was published in Theoretical Chemistry Accounts.
 
-#   
 **Sharing my work with others**
 
 Of course, research isn't complete until you share it. And for me, sharing my research has been a great experience!
@@ -60,14 +54,12 @@ The first time, I was a bit stressed. What if I forget something? What if someon
 In 2024, I gave an oral presentation on our zinc reaction at a global virtual symposium, part of the ACS Spring meeting. I also gave a talk at a national conference at St. Thomas College, Pala, and presented posters at IIT Madras and at Baselius College, Kottayam. And then came a big surprise: my poster on the zinc reaction won the Best Poster Award at Current Trends in Theoretical Chemistry, a conference organised by the Bhabha Atomic Research Centre (BARC), Mumbai!
 A poster or a talk is not only about showing your results. People ask you questions, and those questions help you see your own work in a new way. So, if you ever get a chance to present, take it, even if you're a little nervous. And if you can, take your friends along and share the research with them!
 
-#   
 **IIT Kanpur: Master’s Project**
 
 For my master's thesis in 2025, I worked with Prof. Nisanth N. Nair at IIT Kanpur. This time there were no metals and no catalysts. Instead, I studied a protein called rat amylin.
 What's special about it? Many proteins fold into one definite shape, but this one keeps changing. So, how do you study something that won't sit still? We used molecular dynamics, a computer simulation that follows how the atoms move over time. It's almost like watching a film of the molecule!
 It was my first time learning molecular dynamics, and it was amazing.
 
-#   
 **Best Outgoing Student, CMS College 2025!!**
 
 And here's a moment I'll always keep close to my heart. In 2025, I received the Dr. Thomas Award for the Best Outgoing Student of CMS College, for my postgraduate (PG) years! The award came with a prize of ₹1 lakh (100,000 rupees).
@@ -75,7 +67,6 @@ This award isn't only about marks. It looks at the whole journey of my master's:
 I was also happy to deliver a speech and share my experiences with everyone there. Standing in front of the college where my research began, and telling my own story, made me really proud.
 And this award belongs just as much to my teachers, my friends and my family, who stood by me all the way. Thank you, CMS!
 
-#   
 **From CMS to University of Limerick, Ireland: my PhD and the IRC**
 
 Soon after my results came, I got an interview for a PhD, and then my admission at the University of Limerick, Ireland, under the guidance of Prof. Matthias Vandichel!
