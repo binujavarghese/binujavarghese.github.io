@@ -20,7 +20,7 @@ Pretty Cool! Right?
 
 So, how did I end up doing this? Let's go back to where it all began.
 
-# **Growing up in Kottayam**
+## **Growing up in Kottayam**
 
 My father is a mathematics teacher, and I've loved maths and science since my childhood. 
 
@@ -32,7 +32,7 @@ But it wasn't only books! At St. Anne's I served as the Volunteer Secretary of t
 
 So, with all this love for maths and science, why did I choose chemistry? Let me tell you!
 
-# **Why chemistry? &amp; How I found research**
+## **Why chemistry? &amp; How I found research**
 
 I enjoyed maths and science, but among them all, chemistry was always my favourite! Still, my passion for it didn't come all at once. It grew slowly, step by step, through my academic journey. In 2020 I joined CMS College Kottayam to begin my bachelor's degree in chemistry, and that's where my real curiosity for research began. Thanks to the 17 amazing faculty members of the Department of Chemistry, CMS College! And a special thanks to my mentor and class warden, Prof. Vibin Ipe Thomas, because my research began with a conversation with him.
 
