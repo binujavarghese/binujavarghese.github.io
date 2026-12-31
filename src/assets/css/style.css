@@ -266,3 +266,8 @@ p { margin: 0 0 1em; }
 .page .prose img[src*="Binuja-1"] { width: 380px; max-width: 100%; height: auto; }
 /* Smaller science figures */
 .post .prose img[src*="/Science/"] { width: 580px; max-width: 100%; height: auto; margin: 1.6em auto; }
+/* Atom post: cover picture */
+.post .post-hero[src*="Atom_Cover"] { width: 300px; max-height: none; }
+
+/* Atom post: diagram */
+.post .prose img[src*="/Science/Atom.png"] { width: 580px; }
