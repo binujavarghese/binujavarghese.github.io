@@ -264,3 +264,5 @@ p { margin: 0 0 1em; }
 .post .prose h2 { margin: 1.5em 0 .5em; }
 /* Smaller photo on the About page */
 .page .prose img[src*="Binuja-1"] { width: 380px; max-width: 100%; height: auto; }
+/* Smaller science figures */
+.post .prose img[src*="/Science/"] { width: 480px; max-width: 100%; height: auto; margin: 1.6em auto; }
