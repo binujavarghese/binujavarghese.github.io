@@ -3,7 +3,7 @@ title: My Academic Journey
 description: >-
   BSc, MSc & PhD at UL, Ireland : the degrees and turning points that shaped my
   path. Part 2 of My Path to Research.
-date: 2026-12-25
+date: 2026-12-29
 topic: 🔬 For Researchers
 image: /images/path-2-award.jpg
 featured: true
